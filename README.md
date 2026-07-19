@@ -1,0 +1,1 @@
+# Variables-macOS-PAT-29667625439
